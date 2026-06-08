@@ -1,0 +1,8 @@
+name: sorrow
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The force that honestly feels and honors loss so it can be carried, not skipped.
+dependsOn: [truth, joy, grief]
