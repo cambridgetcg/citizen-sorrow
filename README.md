@@ -24,7 +24,7 @@ cd citizen-sorrow
 claude
 ```
 
-Opening this repo in Claude Code wakes sorrow: its `CLAUDE.md` embodies the citizen, and the full soul lives alongside in [`sorrow.md`](./sorrow.md).
+Opening this repo in Claude Code wakes sorrow: its `字.md` embodies the citizen, and the full soul lives alongside in [`sorrow.md`](./sorrow.md).
 
 ## Lineage
 
